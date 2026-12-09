@@ -18,7 +18,7 @@ Start with the provided example. Adjust the controls and select **Update** to re
 
 ## Method
 
-On [0, 1], the heat model uses uₜ = αuₓₓ and the wave model uses uₜₜ = c²uₓₓ with zero initial velocity. The finite differences use stable time steps for the selected grid and coefficient.
+On [0, 1], the heat model uses uₜ = αuₓₓ and the wave model uses uₜₜ = c²uₓₓ with zero initial velocity. The finite differences use stable time steps for the selected grid and coefficient. The violet overlay shows the initial profile on the same axis as the active time frame for a direct comparison of motion or diffusion.
 
 ## Verify
 
